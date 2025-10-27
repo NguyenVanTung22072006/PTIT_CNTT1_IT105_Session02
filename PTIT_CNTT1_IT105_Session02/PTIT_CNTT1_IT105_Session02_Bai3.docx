@@ -1,0 +1,26 @@
+Hệ thống phần mềm được chọn: Ứng dụng Shopee
+Người dùng:
+Khách hàng (ngNgười mua): Sử dụng Shopee để tìm kiếm, mua sắm, và theo dõi đơn hàng. Mối quan tâm: Giao diện thân thiện, giao dịch nhanh, giá cả cạnh tranh.
+Người bán: Đăng sản phẩm, quản lý đơn hàng, và xử lý giao dịch. Mối quan tâm: Dễ dàng quản lý sản phẩm, tối ưu doanh thu.
+Nhân viên hỗ trợ: Xử lý khiếu nại, hỗ trợ khách hàng qua chat hoặc hotline. Mối quan tâm: Công cụ quản lý hiệu quả, thông tin khách hàng đầy đủ.
+Phần cứng:
+Máy chủ lưu trữ dữ liệu và xử lý giao dịch. Mối quan tâm: Đảm bảo hiệu suất cao, xử lý lượng lớn giao dịch đồng thời.
+Thiết bị di động (điện thoại, máy tính bảng) hoặc máy tính cá nhân của người dùng. Mối quan tâm: Tương thích với nhiều thiết bị người dùng.
+Máy quét mã QR hoặc POS tại kho hàng. Mối quan tâm: Hỗ trợ quy trình kho vận nhanh chóng.
+Phần mềm:
+Ứng dụng Shopee (iOS, Android, web). Mối quan tâm: Hoạt động mượt mà, giao diện thân thiện.
+Hệ thống quản lý kho (WMS). Mối quan tâm: Tích hợp các tính năng như quản lý tồn kho, đồng bộ dữ liệu.
+Hệ thống quản lý giao dịch và thanh toán nội bộ. Mối quan tâm: Đồng bộ dữ liệu giữa các hệ thống liên quan.
+Hệ thống bên ngoài:
+Cổng thanh toán (Momo, ZaloPay, thẻ ngân hàng). Mối quan tâm: Đảm bảo thanh toán an toàn, nhanh chóng.
+Đơn vị vận chuyển (GHN, Giao Hàng Tiết Kiệm). Mối quan tâm: Giao hàng đúng hạn, theo dõi đơn hàng chính xác.
+Dịch vụ đám mây (AWS, Google Cloud) cho lưu trữ và xử lý dữ liệu. Mối quan tâm: Cung cấp tài nguyên máy chủ ổn định, bảo mật.
+Quy trình nghiệp vụ:
+Quy trình mua sắm: Tìm kiếm sản phẩm → Thêm vào giỏ hàng → Thanh toán → Theo dõi đơn hàng. Mối quan tâm: Tối ưu hóa trải nghiệm mua sắm.
+Quy trình bán hàng: Đăng sản phẩm → Xác nhận đơn → Gửi hàng. Mối quan tâm: Tăng hiệu quả vận hành cho người bán.
+Quy trình hoàn tiền/khiếu nại: Xử lý yêu cầu hoàn tiền hoặc đổi trả. Mối quan tâm: Đảm bảo quy trình minh bạch, nhanh chóng.
+Luật lệ:
+Luật thương mại điện tử tại Việt Nam. Mối quan tâm: Tuân thủ quy định pháp luật về giao dịch trực tuyến.
+Quy định bảo vệ dữ liệu cá nhân (Nghị định 13/2023/NĐ-CP). Mối quan tâm: Bảo vệ thông tin cá nhân của người dùng.
+Quy định về thuế và hóa đơn điện tử cho người bán. Mối quan tâm: Đảm bảo người bán tuân thủ nghĩa vụ thuế.
+

@@ -1,0 +1,13 @@
+Quy trình được chọn: Đặt vé máy bay
+Mô tả ngắn quy trình: Người dùng truy cập ứng dụng hoặc website đặt vé máy bay, tìm kiếm chuyến bay theo điểm đi, điểm đến, ngày giờ, và số lượng hành khách. Sau khi chọn chuyến bay phù hợp, người dùng nhập thông tin cá nhân, chọn ghế (nếu có), thực hiện thanh toán, và nhận vé điện tử qua email hoặc ứng dụng.
+Yêu cầu chức năng:
+Tìm kiếm chuyến bay: Người dùng có thể nhập điểm đi, điểm đến, ngày đi, ngày về (nếu có), và số lượng hành khách để xem danh sách các chuyến bay phù hợp.
+Chọn ghế ngồi: Người dùng có thể chọn vị trí ghế ngồi trên chuyến bay (nếu hãng hàng không hỗ trợ) và xem sơ đồ ghế trống.
+Thanh toán vé: Người dùng có thể thanh toán vé máy bay qua nhiều phương thức như thẻ tín dụng, ví điện tử, hoặc chuyển khoản ngân hàng.
+Nhận vé điện tử: Sau khi thanh toán thành công, hệ thống tự động gửi vé điện tử qua email hoặc hiển thị trong ứng dụng để người dùng lưu trữ hoặc in ra.
+Yêu cầu phi chức năng:
+Hiệu suất: Hệ thống phải hiển thị kết quả tìm kiếm chuyến bay trong vòng 3 giây dưới điều kiện mạng bình thường.
+Bảo mật: Hệ thống phải sử dụng mã hóa SSL/TLS và xác thực hai yếu tố (2FA) để bảo vệ thông tin cá nhân và thanh toán của người dùng.
+Khả năng sử dụng: Giao diện phải trực quan, dễ sử dụng, hỗ trợ đa ngôn ngữ (tiếng Việt, tiếng Anh) và tương thích với cả thiết bị di động và máy tính.
+
+

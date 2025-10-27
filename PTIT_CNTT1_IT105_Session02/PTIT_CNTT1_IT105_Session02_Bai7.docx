@@ -1,0 +1,24 @@
+Stakeholder: Khách hàng (Người đặt hàng)
+Vai trò: Sử dụng ứng dụng hoặc website để đặt dịch vụ giao hàng, theo dõi đơn hàng, và thanh toán.
+Mối quan tâm: Giao hàng nhanh chóng, đúng giờ; chi phí hợp lý; giao diện ứng dụng dễ sử dụng; khả năng theo dõi đơn hàng thời gian thực.
+Mức độ ưu tiên: Critical (Khách hàng là trung tâm của hệ thống, sự hài lòng của họ quyết định thành công của dịch vụ).
+Stakeholder: Tài xế giao hàng
+Vai trò: Nhận đơn hàng qua ứng dụng, thực hiện giao hàng đến địa điểm khách hàng yêu cầu, và cập nhật trạng thái đơn hàng.
+Mối quan tâm: Phân bổ đơn hàng công bằng; tính năng định tuyến tối ưu; thanh toán thu nhập nhanh chóng, minh bạch; hỗ trợ khi gặp sự cố.
+Mức độ ưu tiên: Critical (Tài xế là lực lượng vận hành cốt lõi, ảnh hưởng trực tiếp đến chất lượng dịch vụ).
+Stakeholder: Nhà cung cấp (Đối tác kinh doanh)
+Vai trò: Các cửa hàng, nhà hàng, hoặc doanh nghiệp sử dụng FastDelivery để giao sản phẩm đến khách hàng.
+Mối quan tâm: Quy trình đặt và quản lý đơn hàng dễ dàng; tích hợp với hệ thống bán hàng của họ; chi phí dịch vụ hợp lý; báo cáo doanh thu chính xác.
+Mức độ ưu tiên: Major (Đối tác kinh doanh đóng vai trò quan trọng trong việc mở rộng quy mô và nguồn hàng, nhưng không phải yếu tố cốt lõi như khách hàng hoặc tài xế).
+Stakeholder: Ban quản lý FastDelivery
+Vai trò: Đưa ra chiến lược phát triển, giám sát vận hành, và đảm bảo hiệu quả tài chính của hệ thống.
+Mối quan tâm: Tối ưu hóa chi phí vận hành; tăng trưởng số lượng khách hàng và đơn hàng; đảm bảo tuân thủ pháp luật; xây dựng thương hiệu uy tín.
+Mức độ ưu tiên: Major (Quyết định của ban quản lý ảnh hưởng đến định hướng dài hạn, nhưng không trực tiếp tác động đến vận hành hàng ngày).
+Stakeholder: Bộ phận kỹ thuật (IT)
+Vai trò: Phát triển, bảo trì, và đảm bảo hoạt động ổn định của ứng dụng và hệ thống backend.
+Mối quan tâm: Hệ thống ổn định, bảo mật cao; khả năng xử lý lượng lớn giao dịch đồng thời; dễ dàng nâng cấp khi có tính năng mới.
+Mức độ ưu tiên: Critical (Hệ thống kỹ thuật là nền tảng đảm bảo hoạt động liên tục và trải nghiệm người dùng mượt mà).
+Stakeholder: Đơn vị thanh toán bên thứ ba
+Vai trò: Cung cấp cổng thanh toán (như Momo, ZaloPay, hoặc ngân hàng) để xử lý giao dịch giữa khách hàng, tài xế, và đối tác.
+Mối quan tâm: Thanh toán an toàn, nhanh chóng; tích hợp API mượt mà; phí giao dịch hợp lý; hỗ trợ kỹ thuật kịp thời.
+Mức độ ưu tiên: Minor (Đóng vai trò hỗ trợ quan trọng, nhưng không phải yếu tố cốt lõi quyết định vận hành hệ thống).

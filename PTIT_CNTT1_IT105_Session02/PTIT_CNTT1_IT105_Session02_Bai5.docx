@@ -1,0 +1,22 @@
+Kỹ thuật: Phỏng vấn
+Ưu điểm: Cho phép thu thập thông tin chi tiết, sâu sắc từ các bên liên quan thông qua giao tiếp trực tiếp. Người phỏng vấn có thể làm rõ câu trả lời ngay lập tức.
+Hạn chế: Tốn thời gian và công sức, phụ thuộc vào kỹ năng của người phỏng vấn và sự sẵn sàng chia sẻ của người được phỏng vấn.
+Khi nào nên dùng: Khi cần hiểu rõ nhu cầu, quan điểm, hoặc kỳ vọng cụ thể từ một nhóm nhỏ các bên liên quan quan trọng, như giảng viên hoặc quản trị viên hệ thống.
+Tình huống ví dụ: Phỏng vấn giảng viên để tìm hiểu yêu cầu về tính năng tải bài giảng và quản lý bài kiểm tra trong hệ thống học trực tuyến.
+Kỹ thuật: Quan sát
+Ưu điểm: Cung cấp cái nhìn thực tế về cách người dùng tương tác với hệ thống hoặc quy trình hiện tại, giúp phát hiện các vấn đề không được nêu trong phỏng vấn.
+Hạn chế: Không thể nắm bắt được suy nghĩ hoặc động cơ của người dùng, có thể bỏ sót các yêu cầu tiềm ẩn nếu chỉ quan sát trong thời gian ngắn.
+Khi nào nên dùng: Khi cần hiểu rõ quy trình thực tế hoặc hành vi người dùng trong môi trường tự nhiên, đặc biệt với các hệ thống đang vận hành.
+Tình huống ví dụ: Quan sát sinh viên sử dụng hệ thống học trực tuyến hiện tại để xác định các vấn đề về giao diện hoặc khó khăn khi truy cập bài giảng.
+Kỹ thuật: Khảo sát
+Ưu điểm: Thu thập ý kiến từ số lượng lớn người dùng nhanh chóng, tiết kiệm thời gian và chi phí so với phỏng vấn trực tiếp.
+Hạn chế: Câu trả lời có thể thiếu chi tiết, phụ thuộc vào chất lượng câu hỏi và mức độ tham gia của người trả lời.
+Khi nào nên dùng: Khi cần thu thập ý kiến từ một nhóm người dùng lớn, như sinh viên hoặc phụ huynh, để xác định nhu cầu chung.
+Tình huống ví dụ: Gửi khảo sát đến sinh viên để đánh giá nhu cầu về các tính năng như học qua video, diễn đàn thảo luận, hoặc thông báo nhắc nhở.
+Kỹ thuật: Phân tích tài liệu
+Ưu điểm: Cung cấp thông tin nền tảng từ các tài liệu sẵn có (quy trình, báo cáo, hướng dẫn), giúp hiểu bối cảnh mà không cần tương tác trực tiếp.
+Hạn chế: Tài liệu có thể lỗi thời hoặc không đầy đủ, không phản ánh được nhu cầu hiện tại của người dùng.
+Khi nào nên dùng: Khi cần tìm hiểu về quy trình hiện tại hoặc các yêu cầu đã được ghi nhận trước đó, đặc biệt trong giai đoạn đầu của dự án.
+Tình huống ví dụ: Phân tích tài liệu hướng dẫn sử dụng của hệ thống học trực tuyến cũ để xác định các chức năng cần cải thiện, như quản lý điểm số.
+
+

@@ -1,0 +1,9 @@
+Phần mềm được chọn: Ứng dụng ngân hàng trực tuyến (Mobile Banking App)
+Yêu cầu chức năng:
+Chuyển khoản ngân hàng: Người dùng có thể chuyển tiền đến tài khoản khác trong hoặc ngoài ngân hàng, nhập số tiền, số tài khoản, và nội dung giao dịch.
+Xem lịch sử giao dịch: Người dùng có thể xem danh sách các giao dịch đã thực hiện, bao gồm ngày, số tiền, và loại giao dịch (chuyển khoản, thanh toán, v.v.).
+Thanh toán hóa đơn: Người dùng có thể thanh toán hóa đơn (điện, nước, internet) trực tiếp qua ứng dụng bằng cách nhập thông tin hóa đơn hoặc quét mã QR.
+Yêu cầu phi chức năng:
+Bảo mật: Hệ thống phải sử dụng mã hóa SSL/TLS và xác thực hai yếu tố (2FA) để đảm bảo an toàn cho thông tin người dùng và các giao dịch.
+Hiệu suất: Ứng dụng phải hoàn thành xử lý giao dịch và tải dữ liệu trong vòng 2 giây dưới điều kiện mạng ổn định.
+Khả năng sử dụng: Giao diện ứng dụng cần thân thiện, dễ sử dụng, phù hợp với cả người dùng không thành thạo công nghệ, với phông chữ rõ ràng và bố cục trực quan.

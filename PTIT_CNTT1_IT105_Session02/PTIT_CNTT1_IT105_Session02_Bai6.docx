@@ -1,0 +1,20 @@
+Hệ thống được chọn: Hệ thống quản lý bệnh viện
+Dưới đây là danh sách các yếu tố môi trường ảnh hưởng đến hệ thống quản lý bệnh viện, kèm theo giải thích cách từng yếu tố tác động đến yêu cầu kỹ thuật:
+Yếu tố: Người dùng
+Mô tả: Bao gồm bác sĩ, y tá, bệnh nhân, nhân viên hành chính, và quản trị viên bệnh viện, những người tương tác trực tiếp với hệ thống để quản lý hồ sơ y tế, lịch hẹn, và điều trị.
+Tác động đến yêu cầu kỹ thuật: Yêu cầu hệ thống phải có giao diện thân thiện, đa ngôn ngữ (nếu cần), và hỗ trợ truy cập nhanh chóng để tránh lỗi y tế; ví dụ, bác sĩ cần tính năng tìm kiếm hồ sơ bệnh nhân tức thì, dẫn đến yêu cầu về cơ sở dữ liệu hiệu suất cao và bảo mật dữ liệu cá nhân.
+Yếu tố: Phần cứng
+Mô tả: Bao gồm máy tính, máy chủ lưu trữ dữ liệu, thiết bị di động (điện thoại, máy tính bảng), máy quét mã QR cho hồ sơ, và thiết bị y tế kết nối như máy đo huyết áp hoặc máy chụp X-quang.
+Tác động đến yêu cầu kỹ thuật: Yêu cầu hệ thống phải tương thích với nhiều loại phần cứng, hỗ trợ kết nối IoT cho dữ liệu thời gian thực; ví dụ, tích hợp với máy chủ đám mây để xử lý lượng dữ liệu lớn, dẫn đến yêu cầu về khả năng mở rộng và bảo trì phần cứng để tránh gián đoạn dịch vụ y tế khẩn cấp.
+Yếu tố: Phần mềm
+Mô tả: Bao gồm phần mềm quản lý hồ sơ y tế điện tử (EMR), phần mềm lập lịch hẹn, hệ thống quản lý kho thuốc, và các công cụ phân tích dữ liệu y tế.
+Tác động đến yêu cầu kỹ thuật: Yêu cầu hệ thống phải tích hợp mượt mà với các phần mềm hiện có, sử dụng API để trao đổi dữ liệu; ví dụ, phần mềm EMR cần hỗ trợ cập nhật dữ liệu tự động, dẫn đến yêu cầu về tính tương thích và cập nhật phần mềm định kỳ để đảm bảo an toàn và hiệu quả.
+Yếu tố: Hệ thống bên ngoài
+Mô tả: Bao gồm hệ thống bảo hiểm y tế, hệ thống báo cáo y tế quốc gia (như Bộ Y tế Việt Nam), cổng thanh toán điện tử, và dịch vụ đám mây lưu trữ dữ liệu.
+Tác động đến yêu cầu kỹ thuật: Yêu cầu hệ thống phải hỗ trợ tích hợp API với các hệ thống này để trao đổi dữ liệu an toàn; ví dụ, kết nối với hệ thống bảo hiểm để xác minh quyền lợi bệnh nhân, dẫn đến yêu cầu về chuẩn dữ liệu (như HL7) và bảo mật cao để tránh rò rỉ thông tin.
+Yếu tố: Quy trình nghiệp vụ
+Mô tả: Bao gồm quy trình khám bệnh (đăng ký, khám, kê đơn, xuất viện), quản lý kho thuốc, và báo cáo thống kê y tế hàng tháng.
+Tác động đến yêu cầu kỹ thuật: Yêu cầu hệ thống phải tự động hóa các quy trình này để giảm lỗi con người; ví dụ, quy trình kê đơn cần tích hợp kiểm tra tương tác thuốc, dẫn đến yêu cầu về thuật toán AI và luồng công việc (workflow) linh hoạt để hỗ trợ các quy trình thay đổi theo nhu cầu bệnh viện.
+Yếu tố: Luật lệ
+Mô tả: Bao gồm luật bảo vệ dữ liệu y tế (như Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân tại Việt Nam), quy định HIPAA (nếu áp dụng quốc tế), và các tiêu chuẩn y tế như ISO 27799 cho bảo mật thông tin y tế.
+Tác động đến yêu cầu kỹ thuật: Yêu cầu hệ thống phải tuân thủ nghiêm ngặt các quy định này, như mã hóa dữ liệu và kiểm toán truy cập; ví dụ, luật bảo vệ dữ liệu đòi hỏi tính năng xóa dữ liệu theo yêu cầu bệnh nhân, dẫn đến yêu cầu về hệ thống lưu trữ an toàn và báo cáo tuân thủ tự động.

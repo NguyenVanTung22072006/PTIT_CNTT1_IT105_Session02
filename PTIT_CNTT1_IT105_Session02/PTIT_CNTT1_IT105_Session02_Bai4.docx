@@ -1,0 +1,17 @@
+Hệ thống được chọn: Hệ thống học trực tuyến
+Dưới đây là phần mô tả cấu trúc tài liệu SRS (Software Requirements Specification) cho hệ thống học trực tuyến, với mỗi mục kèm tên và giải thích ngắn về vai trò:
+Giới thiệu: Cung cấp tổng quan về tài liệu, bao gồm mục đích và phạm vi của hệ thống học trực tuyến. Vai trò: Giúp người đọc hiểu bối cảnh và mục tiêu của tài liệu.
+Mục tiêu hệ thống: Mô tả các mục tiêu chính mà hệ thống học trực tuyến hướng tới, như hỗ trợ học tập từ xa hoặc quản lý khóa học. Vai trò: Xác định rõ ràng kỳ vọng và giá trị của hệ thống.
+Phạm vi hệ thống: Xác định các chức năng chính và ranh giới của hệ thống, như các tính năng học tập, quản lý người dùng. Vai trò: Định rõ giới hạn và khả năng của hệ thống.
+Định nghĩa và từ viết tắt: Liệt kê các thuật ngữ chuyên ngành, từ viết tắt được sử dụng trong tài liệu. Vai trò: Đảm bảo sự hiểu biết thống nhất giữa các bên liên quan.
+Yêu cầu chức năng: Mô tả chi tiết các tính năng cụ thể của hệ thống, như đăng ký khóa học, xem video bài giảng, làm bài kiểm tra. Vai trò: Xác định các chức năng mà hệ thống phải thực hiện.
+Yêu cầu phi chức năng: Liệt kê các yêu cầu về hiệu suất, bảo mật, khả năng sử dụng, như thời gian tải trang dưới 2 giây hoặc mã hóa dữ liệu người dùng. Vai trò: Đảm bảo chất lượng và trải nghiệm của hệ thống.
+Mô tả người dùng: Xác định các nhóm người dùng (sinh viên, giảng viên, quản trị viên) và nhu cầu của họ. Vai trò: Giúp thiết kế hệ thống phù hợp với từng đối tượng người dùng.
+Mô hình hệ thống: Cung cấp sơ đồ hoặc mô tả luồng hoạt động, như quy trình đăng ký khóa học hoặc nộp bài tập. Vai trò: Minh họa cách hệ thống hoạt động và tương tác.
+Yêu cầu giao diện: Mô tả giao diện người dùng, như bố cục màn hình hoặc tính năng tương tác. Vai trò: Đảm bảo giao diện thân thiện và hỗ trợ trải nghiệm người dùng.
+Yêu cầu tích hợp: Liệt kê các hệ thống bên ngoài cần tích hợp, như cổng thanh toán hoặc dịch vụ lưu trữ đám mây. Vai trò: Đảm bảo khả năng tương thích với các hệ thống liên quan.
+Rủi ro và giả định: Xác định các rủi ro tiềm ẩn (như lỗi hệ thống) và giả định (như người dùng có kết nối internet ổn định). Vai trò: Dự đoán thách thức và điều kiện cần thiết để triển khai.
+Kế hoạch kiểm thử: Mô tả cách kiểm tra các yêu cầu, bao gồm kịch bản kiểm thử cho từng chức năng. Vai trò: Đảm bảo hệ thống đáp ứng đầy đủ các yêu cầu đã đặt ra.
+Phụ lục: Cung cấp thông tin bổ sung, như bảng thuật ngữ, tài liệu tham khảo, hoặc biểu đồ chi tiết. Vai trò: Hỗ trợ thêm thông tin để làm rõ các phần trong tài liệu.
+
+
